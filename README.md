@@ -1,6 +1,6 @@
 # StudentRegistrationSystem
 To the reviewer. Always read the README, important notes there. Thank you\
-Rename this to CODE_REVIEW.md\
+Rename this to CODE_REVIEW.md
 
 Check:\
 Naming Convention\
@@ -10,4 +10,4 @@ Input Validation\
 Exception handling\
 Duplicate code\
 Security\
-Maintainability\
+Maintainability
