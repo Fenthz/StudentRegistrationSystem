@@ -128,7 +128,7 @@ public class StudentRegistration {
 
     public static void main(String[] args) {
         try {
-            if (addStudent("John", 20, 85)) {
+            if (addStudent("Josh", 76, 91)) {
                 System.out.println("Student Added!");
             }
         } catch (IllegalArgumentException exception) {
@@ -136,7 +136,7 @@ public class StudentRegistration {
         }
 
         try {
-            addStudent("John", 20, 85);
+            addStudent("Joshua", 15, 79);
         } catch (IllegalArgumentException exception) {
             System.out.println("Registration failed: " + exception.getMessage());
         }
